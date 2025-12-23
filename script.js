@@ -436,11 +436,19 @@ document.addEventListener("DOMContentLoaded", () => {
     updatePreview();
 
     // Event Listeners
-    htmlInput.addEventListener("input", updatePreview);
+    htmlInput.addEventListener("input", debounce(updatePreview, 300));
     themeToggle.addEventListener("click", toggleTheme);
     newTabBtn.addEventListener("click", openInNewTab);
 
     // Functions
+    function debounce(func, wait) {
+        let timeout;
+        return function (...args) {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => func.apply(this, args), wait);
+        };
+    }
+
     function updatePreview() {
         const content = htmlInput.value;
         const frameDoc =

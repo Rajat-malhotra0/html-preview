@@ -20,16 +20,21 @@
                     id="new-tab-btn"
                     class="btn secondary"
                     title="Open in New Tab"
+                    aria-label="Open preview in new tab"
                 >
-                    <i class="fa-solid fa-up-right-from-square"></i> Open Full
-                    Screen
+                    <i
+                        class="fa-solid fa-up-right-from-square"
+                        aria-hidden="true"
+                    ></i>
+                    Open Full Screen
                 </button>
                 <button
                     id="theme-toggle"
                     class="btn icon-btn"
                     title="Toggle Theme"
+                    aria-label="Toggle dark mode"
                 >
-                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
                 </button>
             </div>
         </header>
@@ -43,6 +48,7 @@
                     id="html-input"
                     placeholder="Paste or type your HTML code here..."
                     spellcheck="false"
+                    aria-label="HTML Code Editor"
                 ></textarea>
             </div>
 
@@ -54,6 +60,7 @@
                     <iframe
                         id="preview-frame"
                         sandbox="allow-scripts allow-same-origin"
+                        title="HTML Live Preview"
                     ></iframe>
                 </div>
             </div>
