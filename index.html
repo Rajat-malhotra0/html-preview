@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>HTML Live Preview</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-code"></i> HTML Previewer
+            </div>
+            <div class="actions">
+                <button
+                    id="new-tab-btn"
+                    class="btn secondary"
+                    title="Open in New Tab"
+                >
+                    <i class="fa-solid fa-up-right-from-square"></i> Open Full
+                    Screen
+                </button>
+                <button
+                    id="theme-toggle"
+                    class="btn icon-btn"
+                    title="Toggle Theme"
+                >
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <main class="container">
+            <div class="editor-pane">
+                <div class="pane-header">
+                    <span><i class="fa-brands fa-html5"></i> HTML Input</span>
+                </div>
+                <textarea
+                    id="html-input"
+                    placeholder="Paste or type your HTML code here..."
+                    spellcheck="false"
+                ></textarea>
+            </div>
+
+            <div class="preview-pane">
+                <div class="pane-header">
+                    <span><i class="fa-solid fa-eye"></i> Live Preview</span>
+                </div>
+                <div class="iframe-container">
+                    <iframe
+                        id="preview-frame"
+                        sandbox="allow-scripts allow-same-origin"
+                    ></iframe>
+                </div>
+            </div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
