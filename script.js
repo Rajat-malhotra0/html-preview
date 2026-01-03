@@ -451,8 +451,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function updatePreview() {
         const content = htmlInput.value;
-        const frameDoc =
-            previewFrame.contentDocument || previewFrame.contentWindow.document;
+        const frameDoc = previewFrame.contentDocument || previewFrame.contentWindow.document;
 
         frameDoc.open();
         frameDoc.write(content);
